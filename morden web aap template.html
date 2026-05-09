@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Mobile App</title>
+    <style>
+        /* CSS to make it feel like a mobile app */
+        :root {
+            --primary-color: #6200ee;
+            --bg-color: #f5f5f5;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            background-color: var(--bg-color);
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        header {
+            background: var(--primary-color);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        main {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .btn {
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 25px;
+            width: 100%;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        /* Bottom Navigation Bar */
+        nav {
+            background: white;
+            display: flex;
+            justify-content: space-around;
+            padding: 10px 0;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My App</h1>
+    </header>
+
+    <main id="app-content">
+        <div class="card">
+            <h2>Welcome!</h2>
+            <p>This is a basic HTML shell for your application.</p>
+            <button class="btn" onclick="handleAction()">Get Started</button>
+        </div>
+    </main>
+
+    <nav>
+        <span>🏠 Home</span>
+        <span>🔍 Search</span>
+        <span>⚙️ Settings</span>
+    </nav>
+
+    <script>
+        function handleAction() {
+            alert("App button clicked!");
+            console.log("Button interaction triggered.");
+        }
+    </script>
+
+</body>
+</html>
